@@ -23,6 +23,6 @@ python-dotenv
 # openai-whisper==20250625
 
 # ── Optional: image-based diagnosis (Phase 2) ────────────────────────────────
-pillow==10.2.0
-torch==2.1.0
-transformers==4.36.0
+# pillow==10.2.0
+# torch==2.1.0
+# transformers==4.36.0
